@@ -1,7 +1,12 @@
 # dSA-2
 sum of all elements
-public class SumOfElements {
-    public static void main(String[] args) {
+
+<br>
+public class SumOfElements
+<br>
+{
+    public static void main(String[] args)
+     {
 
         int[] arr = {10, 20, 30, 40, 50};
 
